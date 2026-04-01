@@ -1,0 +1,29 @@
+# Environment variables (contains secrets/API keys)
+.env
+.env.*
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Large data/cache files
+raw_response.json
+hourly_averages.json
+run_output.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Excel output files
+*.xlsx
